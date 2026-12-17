@@ -20,124 +20,67 @@
   <div class="site-shell">
     <div class="chrome-edge" aria-hidden="true"></div>
 
-    <header class="global-header">
-      <a class="ps3-logo" href="#top" aria-label="PS3DEV home">
-        <img src="assets/images/ps3-logo.png" alt="PS3">
-      </a>
+<header class="global-header header-compact">
+  <a class="ps3-logo" href="./" aria-label="PS3DEV home">
+    <img src="assets/images/ps3-logo.png" alt="">
+  </a>
 
-      <nav class="global-nav" aria-label="Global navigation">
-        <a class="is-current" href="#top">Home</a>
-        <a href="https://deepwiki.com/ps3dev/PSL1GHT">Documentation</a>
-        <a href="https://github.com/ps3dev/ps3dev">Downloads</a>
-        <a href="https://github.com/orgs/ps3dev/repositories">News</a>
-        <a href="https://discord.gg/f7AQGJRyYN">Community</a>
-      </nav>
+  <nav class="global-nav" aria-label="Project links">
+    <a href="https://github.com/ps3dev">GitHub</a>
+    <a href="https://github.com/ps3dev/ps3dev/releases">Releases</a>
+  </nav>
+</header>
 
-      <div class="header-utility">
-        <div class="network-label" aria-label="PS3DEV network">
-          <strong>PS3DEV NETWORK</strong>
-          <span>Open source · Community</span>
-        </div>
-        <form class="deepwiki-search" id="deepwiki-search" role="search">
-          <label class="sr-only" for="deepwiki-query">Search the PSL1GHT DeepWiki</label>
-          <input id="deepwiki-query" name="q" type="search" placeholder="Search PSL1GHT DeepWiki" autocomplete="off">
-          <button type="submit" aria-label="Search PSL1GHT DeepWiki">»</button>
-        </form>
-      </div>
-    </header>
+<div class="brand-tier brand-tier-full">
+  <div class="main-wordmark">
+    <span>PS3DEV</span>
+    <small>Open-source PlayStation®3 development</small>
+  </div>
+</div>
 
-    <div class="brand-tier">
-      <a class="main-wordmark" href="#top" aria-label="PS3DEV home">
-        <span>PS3DEV</span>
-        <small>Open-source PlayStation®3 development</small>
-      </a>
-      <nav class="project-tabs" aria-label="PS3DEV projects">
-        <a class="active" href="https://github.com/ps3dev/ps3dev">PS3DEV</a>
-        <a href="https://github.com/ps3dev/PSL1GHT">PSL1GHT</a>
-        <a href="https://github.com/ps3dev/ps3toolchain">Toolchain</a>
-      </nav>
-    </div>
-
-    <nav class="section-nav" aria-label="Developer sections">
-      <a class="active" href="#get-started">Home</a>
-      <a href="https://github.com/ps3dev/PSL1GHT">SDK</a>
-      <a href="https://github.com/ps3dev/ps3libraries">Libraries</a>
-      <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">Samples</a>
-      <a href="https://themriron2.github.io/ps3dev.github.io/getting-started">Getting Started</a>
-      <a href="https://github.com/ps3dev">Contribute</a>
-    </nav>
+<nav class="section-nav section-nav-primary" aria-label="Main navigation">
+  <a class="active" href="./" aria-current="page">Home</a>
+  <a href="./getting-started">Get Started</a>
+  <a href="https://deepwiki.com/ps3dev/PSL1GHT">SDK</a>
+  <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">Samples</a>
+  <a href="https://discord.gg/f7AQGJRyYN">Community</a>
+</nav>
 
     <div class="content-frame">
-      <aside class="left-rail" aria-label="Developer quick start">
-        <nav class="quick-start">
-          <h2>Developer Quick Start</h2>
-          <a class="active" href="https://github.com/ps3dev/ps3dev">Install PS3DEV</a>
-          <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">Build Hello World</a>
-          <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">Explore Samples</a>
-          <a href="https://deepwiki.com/ps3dev/PSL1GHT">Learn PSL1GHT</a>
-          <a href="https://deepwiki.com/ps3dev/PSL1GHT">Debug on Hardware</a>
-          <a href="https://deepwiki.com/ps3dev/PSL1GHT">Browse the API</a>
-          <a href="https://github.com/ps3dev">Contribute Code</a>
-          <a href="https://discord.gg/f7AQGJRyYN">Join the Community</a>
-        </nav>
-
-        <section class="build-availability" aria-labelledby="availability-title">
-          <h2 id="availability-title">Build Availability</h2>
-          <div><span>Linux x86_64</span><strong class="ready">Ready</strong></div>
-          <div><span>macOS Intel</span><strong class="ready">Ready</strong></div>
-          <div><span>macOS ARM</span><strong class="beta">Beta</strong></div>
-          <div><span>Source build</span><strong class="ready">Ready</strong></div>
+      <aside class="left-rail" aria-labelledby="dev-kit-title">
+        <section class="dev-kit">
+          <h2 id="dev-kit-title">RESOURCES</h2>
+          <dl>
+            <div>
+              <dt>ps3toolchain</dt>
+              <dd>Compile code for the PS3.</dd>
+            </div>
+            <div>
+              <dt>PSL1GHT</dt>
+              <dd>The complete modern homebrew SDK.</dd>
+            </div>
+            <div>
+              <dt>ps3libraries</dt>
+              <dd>A collection of libraries for PS3 development.</dd>
+            </div>
+          </dl>
         </section>
       </aside>
 
-      <!-- PAGE CONTENT START -->
       <main class="main-content" id="main-content">
-        <section class="hero-column" id="get-started">
+        <section class="home-hero" aria-labelledby="home-title">
           <figure class="hero-frame">
-            <img src="assets/images/ps3-hero.jpg" alt="An original-model PlayStation 3 console in a glossy three-quarter view against a black background">
+            <img src="assets/images/ps3-hero.jpg"
+                alt="Original-model PlayStation 3 console">
           </figure>
 
           <div class="intro-copy">
-            <h1>PS3DEV – <span>The Master Repository</span></h1>
-            <p>PS3DEV is the main repository for the PlayStation®3 homebrew and development ecosystem. It brings together the essential libraries, tools, samples, documentation, and build infrastructure to create and run homebrew applications on PS3.</p>
+            <h1 id="home-title">Build homebrew for PS3</h1>
+            <p>PS3DEV brings together the open-source toolchain, SDK and samples
+              you need to build and run your first PlayStation 3 application.</p>
+            <a class="hero-cta" href="./getting-started">Get Started →</a>
           </div>
-
-          <section class="source-block" aria-labelledby="source-title">
-            <h2 id="source-title">Clone the PS3DEV repository</h2>
-            <p>Get the latest source, libraries, tools, samples, and documentation that power the PS3 homebrew community.</p>
-            <div class="command-box">
-              <code id="clone-command">git clone https://github.com/ps3dev/ps3dev.git</code>
-              <button type="button" data-copy-target="clone-command">Copy</button>
-            </div>
-          </section>
         </section>
-
-        <aside class="destination-panel" aria-label="Developer destinations">
-          <a href="https://themriron2.github.io/ps3dev.github.io//getting-started">
-            <strong>Get Started</strong>
-            <small>Go from a clean system to your first PS3 executable.</small>
-          </a>
-          <a href="https://github.com/ps3dev/ps3toolchain">
-            <strong>Install PS3DEV</strong>
-            <small>Set up the compiler, tools and environment for your platform.</small>
-          </a>
-          <a href="https://github.com/ps3dev/PSL1GHT">
-            <strong>Use PSL1GHT</strong>
-            <small>Access graphics, input, audio, networking and system services.</small>
-          </a>
-          <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">
-            <strong>Browse Samples</strong>
-            <small>Start from focused examples for PPU, SPU, RSX and libraries.</small>
-          </a>
-          <a href="https://deepwiki.com/ps3dev/PSL1GHT">
-            <strong>Read Documentation</strong>
-            <small>Find setup guides, API references and technical notes.</small>
-          </a>
-          <a href="https://discord.gg/f7AQGJRyYN">
-            <strong>Connect with Developers</strong>
-            <small>Ask questions, report issues and help revive the ecosystem.</small>
-          </a>
-        </aside>
       </main>
       <!-- PAGE CONTENT END -->
     </div>
@@ -145,16 +88,9 @@
     <footer class="site-footer">
       <a class="footer-wordmark" href="#top">PS3DEV</a>
       <div class="footer-copy">
-        <nav aria-label="Footer navigation">
-          <a href="https://deepwiki.com/ps3dev/PSL1GHT">Documentation</a>
-          <a href="https://github.com/ps3dev/ps3dev">Downloads</a>
-          <a href="https://github.com/ps3dev">GitHub</a>
-          <a href="https://github.com/ps3dev">Contributing</a>
-          <a href="https://github.com/ps3dev/ps3dev">License</a>
-        </nav>
         <p>PS3DEV and PSL1GHT are independent community projects and are not affiliated with or endorsed by Sony Interactive Entertainment.</p>
       </div>
-      <div class="open-source-badge"><strong>Open Source</strong><span>Build · Learn · Share</span></div>
+      <div class="open-source-badge"><strong>Open Source</strong></div>
     </footer>
   </div>
 
