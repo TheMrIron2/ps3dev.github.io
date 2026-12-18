@@ -1,0 +1,45 @@
+/* Shared layout for PS3DEV interior pages. The homepage only loads styles.css. */
+.interior-page .site-shell {
+  min-height: 0;
+}
+
+.interior-content > .main-content {
+  display: block;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.interior-content > .left-rail {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.standard-page { max-width: 860px; }
+.standard-page .intro-copy { padding-top: 0; }
+.standard-page .guide-section { margin-top: 16px; }
+.standard-page .guide-section p + p { margin-top: .75rem; }
+.standard-page a { text-underline-offset: .15em; }
+
+.guide-command {
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid var(--line-soft);
+  background: #08090a;
+  overflow-x: auto;
+  color: var(--ink);
+  font: 12px/1.5 var(--mono);
+}
+
+.guide-command:focus-visible,
+.page-contents a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+@media (max-width: 900px) {
+  .interior-content > .main-content,
+  .interior-content > .left-rail {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
