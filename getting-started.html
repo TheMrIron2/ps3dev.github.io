@@ -67,20 +67,23 @@
   <p><pre class="guide-command" tabindex="0" aria-label="Shell commands"><code id="sdk-env">export PS3DEV=/usr/local/ps3dev
 export PSL1GHT="$PS3DEV"
 export PATH="$PS3DEV/bin:$PS3DEV/ppu/bin:$PS3DEV/spu/bin:$PATH"
-</code></pre></p>
-<p>You can run <code>source ~/.bashrc</code> (or <code>source ~/.zprofile</code> on macOS) to apply the changes or open a new terminal.</p>
-<p>Verify the setup by running <code>ppu-gcc --version</code>. It should display the version information for the PPU GCC compiler.
-<br>Congratulations, you have successfully set up the PS3DEV environment!</p>
-</section>
+  </code></pre></p>
+  <p>You can run <code>source ~/.bashrc</code> (or <code>source ~/.zprofile</code> on macOS) to apply the changes or open a new terminal.</p>
+  <p>Verify the setup by running <code>ppu-gcc --version</code>. It should display the version information for the PPU GCC compiler.
+  <br>Congratulations, you have successfully set up the PS3DEV environment!</p>
+  </section>
 
-<section class="source-block guide-section" id="build-a-sample">
-  <h2>3. Build your first sample</h2>
-  <p>You can find samples in the <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">PSL1GHT repository</a>.<br>You can run the following command from the root of the PSL1GHT directory to build a simple message sample:</p>
-  <p><pre class="guide-command" tabindex="0" aria-label="Shell commands"><code>make -C samples/sys/msgdialog
-</code></pre></p>
-  <p>This will generate a runnable SELF file in the <code>samples/sys/msgdialog</code> directory. Try it yourself!</p>
-  <p><b>NOTE:</b> RPCS3's support for homebrew is not reflective of real hardware. Some samples only work on a real PS3.</p>
-</section>
+  <section class="source-block guide-section" id="build-a-sample">
+    <h2>3. Build your first sample</h2>
+    <p>You can find samples in the <a href="https://github.com/ps3dev/PSL1GHT/tree/master/samples">PSL1GHT repository</a>.<br>You can run the following command from the root of the PSL1GHT directory to build a simple message sample:</p>
+    <p><pre class="guide-command" tabindex="0" aria-label="Shell commands"><code>make -C samples/sys/msgdialog</code></pre></p>
+    <p>This will generate a runnable SELF file in the <code>samples/sys/msgdialog</code> directory. Try it yourself!</p>
+  </section>
+
+  <section class="source-block guide-section" id="run-the-sample">
+    <h2>4. Run the sample</h2>
+    <p>To run the sample, you can use <a href="https://github.com/bucanero/ps3loadx">ps3loadx</a> to load the SELF file onto your PS3. Install PS3LoadX on your PS3 and follow the README's instructions.</p>
+    <p>PSL1GHT does have <a href="https://github.com/ps3dev/PSL1GHT/tree/master/tools/ps3load">ps3load</a>, but it is more limited in functionality. RPCS3 can boot SELF files, but don't assume it reflects the behavior of a real PS3.</p>
         </article>
       </main>
 
@@ -90,6 +93,7 @@ export PATH="$PS3DEV/bin:$PS3DEV/ppu/bin:$PS3DEV/spu/bin:$PATH"
           <a href="#build-dependencies">Build and Dependencies</a>
           <a href="#set-up-the-sdk">Set up the SDK</a>
           <a href="#build-a-sample">Build a sample</a>
+          <a href="#run-the-sample">Run the sample</a>
         </nav>
       </aside>
     </div>
